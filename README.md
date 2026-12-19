@@ -18,4 +18,4 @@ Hotel Booking Demand (Kaggle), berisi 119.390 data booking City Hotel dan Resort
 - Booking paling ramai pada Agustus dan paling sepi pada November sampai Januari.
 
 ## Screenshot Dashboard
-![Dashboard](screenshot.png)   
+![Dashboard](screenshot1.png)   
